@@ -1,0 +1,40 @@
+{
+  "name": "CodeConnectDemo Component Library",
+  "version": "1.0.0",
+  "components": [
+    {
+      "figmaNodeName": "Button/Primary",
+      "component": "Button",
+      "source": "components/Button/Button.tsx",
+      "props": {
+        "children": {
+          "type": "string",
+          "required": true,
+          "description": "Button text content"
+        },
+        "variant": {
+          "type": "'primary' | 'secondary' | 'outline'",
+          "default": "primary",
+          "description": "Button style variant"
+        },
+        "size": {
+          "type": "'small' | 'medium' | 'large'",
+          "default": "medium",
+          "description": "Button size"
+        },
+        "disabled": {
+          "type": "boolean",
+          "default": false,
+          "description": "Whether the button is disabled"
+        }
+      },
+      "example": {
+        "props": {
+          "children": "Register Now",
+          "variant": "primary"
+        }
+      }
+    }
+  ]
+}
+
